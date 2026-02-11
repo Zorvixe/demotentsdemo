@@ -44,7 +44,7 @@
 }
 
 .product-title {
-  font-size: 2rem;
+  font-size: 1.8rem;
   font-weight: 600;
   color: #333;
   margin-bottom: 1rem;
@@ -56,8 +56,9 @@
 }
 
 .current-price {
-  color: #e74c3c;
+  color: #3ce761;
   font-weight: bold;
+  font-size: 1.4rem;
 }
 
 .old-price {
