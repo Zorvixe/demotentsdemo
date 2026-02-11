@@ -1,0 +1,119 @@
+/* 💛 Section Heading */
+.section-title-main {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #0d3b66;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title-main::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: #f4b400; /* Yellow Accent */
+  border-radius: 5px;
+}
+
+.section-subtext {
+  font-size: 0.95rem;
+  color: #6c757d;
+  margin-top: 18px;
+  margin-bottom: 5px !important;
+}
+
+/* 🧩 Card Layout (Wedding Style Match) */
+.tent-card {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.tent-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(244, 180, 0, 0.35); /* Yellow Glow */
+}
+
+/* 📸 Image */
+.image-container {
+  position: relative;
+  overflow: hidden;
+  background: #f8f9fa;
+  padding: 0;
+  margin: 0;
+}
+
+.tent-image,
+.image-container img {
+  width: 100% !important;
+  height: 280px !important; /* Same as WeddingTents */
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  border-radius: 0;
+}
+
+.tent-card:hover .tent-image,
+.tent-card:hover .image-container img {
+  transform: scale(1.08);
+}
+
+/* 🏷️ Badge */
+.photo-badge {
+  position: absolute;
+  bottom: 6px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* 🧾 Text */
+.tent-title {
+  font-weight: 500 !important;
+  color: #222;
+  margin-bottom: 6px;
+  min-height: 45px;
+}
+
+.tent-price {
+  color: #f4b400;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* 📦 Equal Height */
+.row.g-4 > [class*="col-"] {
+  display: flex !important;
+}
+
+/* 🖼️ Modal Thumbnail Section */
+.similar-images {
+  background: #fafafa;
+  border-top: 1px solid #eee;
+}
+
+.similar-thumb {
+  transition: 0.2s;
+}
+
+.similar-thumb:hover {
+  border-color: #f4b400 !important;
+  transform: scale(1.03);
+}

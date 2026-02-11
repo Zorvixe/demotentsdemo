@@ -1,0 +1,259 @@
+.tent-section {
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #ffffff 0%, #fff7e5 100%);
+}
+
+.section-title {
+  display: flex;
+  justify-content: flex-start;
+  align-items: start;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  text-decoration: none !important;
+  padding-bottom: 30px;
+}
+
+
+
+/* MAIN GRID */
+.tent-layout {
+  display: grid;
+  grid-template-columns: 32% 68%;
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* LEFT BOX */
+.tent-left-box {
+  background-image: url("/tents123.png");
+  background-size: cover;
+  background-position: center;
+  border-radius: 14px;
+  padding: 26px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.tent-left-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 14px;
+  z-index: 1;
+}
+
+.tent-left-list,
+.view-btn {
+  position: relative;
+  z-index: 2;
+}
+
+.tent-left-list {
+  margin-top: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.tent-left-list li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tent-left-list li:hover {
+  color: #ffb400;
+}
+
+/* BUTTON */
+.view-btn {
+  margin-top: 22px;
+  padding: 12px 24px;
+  background: #ffb400;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: #e29a00;
+  transform: translateY(-2px);
+}
+
+/* RIGHT GRID */
+.tent-right-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* TENT CARD */
+.tent-card {
+  display: flex;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 180, 0, 0.35);
+  padding: 22px 18px;
+  border-radius: 14px;
+  align-items: center;
+  transition: 0.35s;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.tent-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.18);
+  border-color: #ffb400;
+}
+
+.tent-card img {
+  width: 100px;
+  height: 100px;
+ 
+  object-fit: cover;
+}
+
+.tent-details h3 {
+  font-size: 1.18rem;
+  margin-bottom: 6px;
+  color: #000;
+  font-weight: 700;
+}
+
+.tent-details p {
+  margin: 2px 0;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.category-image-card {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  /* border-radius: 16px; */
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* FULL CLEAR IMAGE */
+.category-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.category-card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 14px 18px;
+  /* background: rgba(0, 0, 0, 0.35);  */
+}
+
+
+.category-card-title {
+  color: #000;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Hover */
+.category-image-card:hover .category-card-img {
+  transform: scale(1.06);
+}
+
+
+/* ================== MOBILE FIX – FULL RESPONSIVE ================== */
+
+@media (max-width: 900px) {
+  .tent-layout {
+    grid-template-columns: 1fr;
+  }
+  .tent-left-list {
+    margin-top: 120px;
+  }
+}
+
+/* ---------------- MOBILE VIEW (600px) ---------------- */
+@media (max-width: 600px) {
+  .tent-section {
+    padding: 30px 15px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  /* Main layout as single column */
+  .tent-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* LEFT BOX MOBILE */
+  .tent-left-box {
+    padding: 20px;
+    min-height: 240px;
+    background-position: center;
+  }
+
+  /* List becomes 2 columns on mobile */
+  .tent-left-list {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 16px;
+    font-size: 0.9rem;
+  }
+
+  .view-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+
+  /* RIGHT GRID → 2 in one row on mobile */
+  .tent-right-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  /* MOBILE TENT CARD */
+  .tent-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .tent-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+
+  .tent-details h3 {
+    font-size: 1rem;
+  }
+
+  .tent-details p {
+    font-size: 0.85rem;
+  }
+}

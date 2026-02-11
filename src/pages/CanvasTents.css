@@ -1,0 +1,164 @@
+/* 🏕️ Section Heading */
+.section-title-main {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #4e342e; /* Earthy brown tone */
+  text-transform: uppercase;
+  position: relative;
+}
+
+.section-title-main::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: #a1887f; /* Warm beige accent */
+  border-radius: 5px;
+}
+
+.section-subtext {
+  font-size: 0.95rem;
+  color: #6c757d;
+  margin-top: 18px;
+}
+
+/* 🧩 Card Layout */
+.tent-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+}
+
+.tent-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* 📸 Product Image */
+.image-container {
+  position: relative;
+  overflow: hidden;
+  background-color: #f8f9fa;
+}
+
+.tent-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tent-card:hover .tent-image {
+  transform: scale(1.05);
+}
+
+/* 🏷️ +2 Badge */
+.photo-badge {
+  position: absolute;
+  bottom: 6px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* 🧾 Text */
+.tent-title {
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 6px;
+  min-height: 45px;
+  line-height: 1.3;
+}
+
+.tent-price {
+  color: #a1887f; /* Beige-brown accent */
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* ⚖️ Equal Height Grid */
+.row.g-4 > [class*="col-"] {
+  display: flex;
+}
+
+.tent-card {
+  width: 100%;
+  height: 100%;
+}
+.contact-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.icon-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-buttons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Contact Us text button */
+.contactus-p {
+  font-size: 18px;
+  font-weight: 600;
+  background: transparent;
+  border: none;
+  color: #222;
+  cursor: default;
+  padding: 6px 10px;
+}
+
+/* icon buttons base */
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* WhatsApp */
+.icon-btn.whatsapp {
+  background-color: #25d366;
+}
+
+/* Phone */
+.icon-btn.phone {
+  background-color: #007bff;
+}
+
+/* hover */
+.icon-btn:hover {
+  transform: scale(1.15);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  color: #ffca28;
+}
